@@ -1,0 +1,6 @@
+5 | 2022-05-23 00:00:00 | Gabriel Silva | 1958.79 | Entregue | 9 | Transferência | 2024-07-18 | Porto Alegre | Livros
+6 | 2022-07-24 00:00:00 | Carlos Souza | 1883.91 | Entregue | 3 | Pix | 2024-03-30 | São Paulo | Instrumentos Musicais
+2 | 2023-05-13 00:00:00 | Igor Silva | 2737.5 | Pago | 4 | Pix | 2024-11-11 | Porto Alegre | Alimentos
+3 | 2024-10-16 00:00:00 | Igor Silva | 4719.21 | Pago | 3 | Boleto | 2022-06-17 | Fortaleza | Livros
+1 | 2023-08-11 00:00:00 | Ana Oliveira | 3023.96 | Pendente | 8 | Pix | 2023-04-25 | Belo Horizonte | Esporte
+4 | 2022-09-13 00:00:00 | Bruno Santos | 2284.29 | Pendente | 1 | Cartão | 2024-05-08 | Rio de Janeiro | Instrumentos Musicais
